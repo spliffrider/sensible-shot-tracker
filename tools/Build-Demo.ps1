@@ -1,4 +1,4 @@
-# Windows build entry point for the signed two-session prototype.
+# Windows build entry point for the signed Sensible test APK.
 [CmdletBinding()]
 param([switch]$Offline)
 $ErrorActionPreference = 'Stop'

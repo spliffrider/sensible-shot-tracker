@@ -23,6 +23,7 @@ import android.widget.Toast;
 import java.util.StringJoiner;
 
 public final class SessionActivity extends PineActivity {
+    private DemoStore store;
     static final String KEY = "demo_id";
     private DemoSession session;
     private Dialog editorDialog;
@@ -30,6 +31,7 @@ public final class SessionActivity extends PineActivity {
 
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
+        store = new DemoStore(this);
         page(R.layout.session);
         findViewById(R.id.history).setOnClickListener(v -> finish());
         findViewById(R.id.other).setOnClickListener(v -> {

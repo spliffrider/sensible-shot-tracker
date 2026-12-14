@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">Sensible</string>
+    <string name="dart_turn">Turn %1$d\u0020\u0020 · \u0020\u0020%2$d pts\u0020\u0020 / \u0020\u0020Total %3$d</string>
+    <string name="show_dart">Show dart %1$d</string>
     <string name="demo">Demo data</string>
     <string name="latest">Latest session</string>
     <string name="history">History</string>

@@ -9,11 +9,13 @@ import android.widget.TextView;
 import java.util.EnumMap;
 
 public final class MainActivity extends PineActivity {
+    private DemoStore store;
     private final EnumMap<DemoSession, View> rows = new EnumMap<>(DemoSession.class);
     private final DemoSession latest = DemoSession.PORTRAIT;
 
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
+        store = new DemoStore(this);
         page(R.layout.main);
         findViewById(R.id.latest).setClipToOutline(true);
         findViewById(R.id.latest).setOnClickListener(v -> open(latest));

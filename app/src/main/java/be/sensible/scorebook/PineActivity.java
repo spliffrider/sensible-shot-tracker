@@ -3,7 +3,6 @@ package be.sensible.scorebook;
 import android.app.Activity;
 import android.graphics.Insets;
 import android.os.Build;
-import android.os.Bundle;
 import android.view.View;
 import android.view.WindowInsets;
 import android.view.WindowInsetsController;
@@ -11,13 +10,6 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 
 abstract class PineActivity extends Activity {
-    DemoStore store;
-
-    @Override protected void onCreate(Bundle state) {
-        super.onCreate(state);
-        store = new DemoStore(this);
-    }
-
     final int dp(int size) {
         return Math.round(size * getResources().getDisplayMetrics().density);
     }
