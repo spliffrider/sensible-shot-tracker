@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="22dp" android:background="@drawable/dialog_panel">
+    <TextView style="@style/Label.Heading" android:text="@string/edit_title"/>
+    <TextView style="@style/Label.Muted" android:layout_marginTop="20dp"
+        android:labelFor="@+id/editor" android:text="@string/session_title"/>
+    <EditText android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:id="@id/editor" android:inputType="textCapSentences" android:maxLength="36"
+        android:singleLine="true" android:imeOptions="actionDone|flagNoExtractUi"
+        android:importantForAutofill="no" android:textColor="@color/ink" android:textSize="18sp"
+        android:minHeight="52dp" android:selectAllOnFocus="true"/>
+    <TextView style="@style/Label.Muted" android:id="@+id/hint" android:text="@string/rename_hint"
+        android:accessibilityLiveRegion="polite"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="20dp" android:gravity="end">
+        <Button style="@style/Label.Action" android:id="@+id/cancel" android:text="@string/cancel"/>
+        <Button style="@style/Label.Action" android:id="@+id/save" android:layout_marginStart="15dp"
+            android:text="@string/save" android:minWidth="90dp" android:background="@drawable/primary"
+            android:textColor="@color/ink_on_green"/>
+    </LinearLayout>
+</LinearLayout>

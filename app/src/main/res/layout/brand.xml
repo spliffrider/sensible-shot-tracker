@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="48dp" android:gravity="center_vertical" android:orientation="horizontal">
+    <TextView style="@style/Label.Heading" android:layout_width="0dp" android:layout_weight="1"
+        android:gravity="center_vertical" android:drawableStart="@drawable/ic_layers"
+        android:drawablePadding="9dp" android:text="@string/app_name"/>
+    <TextView style="@style/Label" android:fontFamily="sans-serif-medium"
+        android:text="@string/demo" android:textSize="12sp" android:textColor="@color/green"
+        android:background="@drawable/badge" android:paddingHorizontal="12dp" android:paddingVertical="6dp"/>
+</LinearLayout>

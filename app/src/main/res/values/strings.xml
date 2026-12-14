@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Sensible</string>
+    <string name="demo">Demo data</string>
+    <string name="latest">Latest session</string>
+    <string name="history">History</string>
+    <string name="demo_count">2 sessions</string>
+    <string name="example_disclaimer">Example scores are independent of the photos.</string>
+    <string name="detail_disclaimer">Example scores are independent of the photo.</string>
+    <string name="details_date">%1$s  ·  %2$s</string>
+    <string name="portrait">Portrait</string>
+    <string name="landscape">Landscape</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="photo_action">View full %1$s photo</string>
+    <string name="close_photo">Close photo</string>
+    <string name="sample_score">Sample score</string>
+    <string name="average">Average</string>
+    <string name="score_max">/ 100</string>
+    <string name="point_list">Sample values: %1$s</string>
+    <string name="open_session">Open %1$s, %2$s, %3$s out of 100</string>
+    <string name="edit_title">Edit title</string>
+    <string name="session_title">Session title</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="saved">Title saved on this device</string>
+    <string name="blank_error">Enter a title or tap Cancel.</string>
+    <string name="save_error">Couldn’t save changes. Check storage and try again.</string>
+    <string name="rename_hint">Up to 36 characters</string>
+</resources>

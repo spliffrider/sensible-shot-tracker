@@ -1,0 +1,22 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:background="@drawable/row" android:gravity="center_vertical"
+    android:clickable="true" android:focusable="true" android:padding="12dp">
+    <ImageView android:id="@+id/thumb" android:layout_width="0dp" android:layout_weight="36"
+        android:layout_height="100dp" android:importantForAccessibility="no"
+        android:background="@drawable/thumb" android:scaleType="fitCenter"/>
+    <LinearLayout android:layout_width="0dp" android:layout_weight="64" android:layout_height="wrap_content"
+        android:layout_marginStart="14dp" android:layout_marginEnd="5dp" android:orientation="vertical">
+        <TextView style="@style/Label.Muted" android:id="@+id/date"/>
+        <TextView style="@style/Label" android:id="@+id/title" android:layout_marginTop="4dp"
+            android:textSize="16sp" android:textStyle="bold" android:ellipsize="end" android:maxLines="2"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="9dp" android:orientation="horizontal">
+            <TextView style="@style/Label" android:id="@+id/score" android:textSize="23sp"
+                android:textStyle="bold" android:textColor="@color/green"/>
+            <TextView style="@style/Label.Muted" android:layout_marginStart="6dp" android:text="@string/score_max"/>
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_width="19dp" android:layout_height="19dp" android:src="@drawable/ic_chevron"
+        android:importantForAccessibility="no"/>
+</LinearLayout>

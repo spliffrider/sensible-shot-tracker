@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Sensible" parent="@style/PineBase">
+        <item name="android:windowLightNavigationBar">@bool/light_ui</item>
+    </style>
+</resources>
