@@ -1,5 +1,7 @@
 # A quick test of Sensible 0.2.0
 
+[Preview a turn on GitHub](../README.md#watch-the-demo) or [download the 34-second walkthrough (MP4)](https://github.com/spliffrider/sensible-shot-tracker/releases/download/v0.2.0/Sensible-Darts-Emulator.mp4). It shows the four setup taps, automatic scoring and saving a turn on an Android emulator with a simulated camera feed.
+
 [Download Sensible.apk](https://github.com/spliffrider/sensible-shot-tracker/releases/download/v0.2.0/Sensible.apk) on your Android phone. Install the update over the previous demo if you have it. You can switch to airplane mode once it’s downloaded.
 
 ## No dartboard handy?

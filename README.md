@@ -6,11 +6,26 @@ Sensible is a single-player darts practice app. It uses the rear camera to estim
 
 **Camera scoring is experimental.** Check each turn before you save it. A single view can miss a dart or read the wrong bed, especially with overlapping flights, low contrast, shadows or a moving phone. A physical board and the Galaxy S22 Ultra still need testing.
 
+## Watch the demo
+
+[Full walkthrough · 34 seconds (MP4)](https://github.com/spliffrider/sensible-shot-tracker/releases/download/v0.2.0/Sensible-Darts-Emulator.mp4) · [Scoring close-up · 13 seconds (MP4)](https://github.com/spliffrider/sensible-shot-tracker/releases/download/v0.2.0/Sensible-Darts-Live.mp4)
+
+The walkthrough shows where to tap to set up the board, how Sensible counts each dart and how to save a turn. We recorded the released APK on an Android 15 emulator using a simulated dartboard video as the camera feed.
+
+<p align="center">
+  <a href="https://github.com/spliffrider/sensible-shot-tracker/releases/download/v0.2.0/Sensible-Darts-Emulator.mp4"><img src="docs/screens/live-darts.gif" width="360" alt="Sensible scores treble 20, double 6 and bull automatically. The total rises from 60 to 72 to 122."></a>
+</p>
+
+<details>
+<summary>Home screen, simulation and score correction</summary>
+
 <p>
   <img src="docs/screens/dart-home.png" width="30%" alt="Start a camera session or a simulation">
   <img src="docs/screens/dart-turn.png" width="30%" alt="Simulated three-dart turn with 122 points">
   <img src="docs/screens/dart-correction.png" width="30%" alt="Correct an individual dart">
 </p>
+
+</details>
 
 ## Try it
 
